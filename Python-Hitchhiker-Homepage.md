@@ -1,5 +1,3 @@
-# Python Hitchhiker
-
 # Python Hitchhiker에 오신 여러분 환영합니다!
 
 [notion 페이지](https://github.com/innohack2021/python-hitchhiker/wiki/Python-Hitchhiker/_edit)
